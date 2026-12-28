@@ -2,7 +2,7 @@
  * KONFIGURASI UNDANGAN
  * Ubah semua data di sini.
  */
-const CONFIG = {
+window.CONFIG = {
   couple: {
     short: "Rizky & Nadia",
     groom: {
